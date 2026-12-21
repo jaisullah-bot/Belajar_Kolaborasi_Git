@@ -11,4 +11,4 @@ print("Nama Lengkap :", nama)
 print("Alamat       :", alamat, "\n              Kota :", kota)
 print("Hobi         :", hobi)
 
-print("-----------------------------------------")
+print("selesai belajar cherry-pick")
